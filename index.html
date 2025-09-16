@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talent Connect - Job Consultancy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="navbar">
+        <a href="#" class="logo">JOB CONSULTANCY</a>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#jobs">Jobs</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <h1>Your Next Career Move Starts Here.</h1>
+        <p>Connecting top talent with leading companies worldwide.</p>
+        <div class="cta-buttons">
+          <button class="cta-btn primary-btn" onclick="showForm('job-seeker')">
+            For Job Search
+          </button>
+          <button class="cta-btn secondary-btn" onclick="showForm('employer')">
+            I'm an Employer
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+          <div class="service-item">
+            <h3>For Job Search</h3>
+            <ul>
+              <li><i class="icon"></i>Resume Review</li>
+              <li><i class="icon"></i>Interview Prep</li>
+              <li><i class="icon"></i>Career Coaching</li>
+            </ul>
+          </div>
+          <div class="service-item">
+            <h3>For Companies</h3>
+            <ul>
+              <li><i class="icon"></i>Talent Sourcing</li>
+              <li><i class="icon"></i>Executive Search</li>
+              <li><i class="icon"></i>Market Analysis</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="jobs" class="section">
+        <h2>Featured Jobs</h2>
+        <div id="job-list" class="job-list"></div>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About Us</h2>
+        <p class="about-text">
+          We are a team of dedicated professionals passionate about connecting
+          talented individuals with meaningful opportunities. Our mission is to
+          simplify the hiring process and build long-lasting relationships.
+        </p>
+        <div class="testimonials">
+          <blockquote>
+            "Talent Connect helped me land my dream job in just a few weeks. The
+            support was incredible!" <cite>- Jane Doe, Software Engineer</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <h2>Contact Us</h2>
+        <div id="contact-form-container">
+          <form id="job-seeker-form" class="contact-form">
+            <h3>Job Seeker Form</h3>
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Your Message"
+              required
+            ></textarea>
+            <button type="submit">Submit</button>
+          </form>
+          <form id="employer-form" class="contact-form hidden">
+            <h3>Employer Form</h3>
+            <input
+              type="text"
+              name="company"
+              placeholder="Company Name"
+              required
+            />
+            <input
+              type="text"
+              name="name"
+              placeholder="Contact Name"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Job Description"
+              required
+            ></textarea>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
